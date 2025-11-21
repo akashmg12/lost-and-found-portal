@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name"viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>College Lost & Found Portal</h1>
+    <p>Report items with user photo & item photo.</p>
+</header>
+
+<div class="container">
+
+    <div class="form-container">
+        <h2>Add Lost/Found Item</h2>
+
+        <select id="itemType">
+            <option value="Lost">Lost</option>
+            <option value="Found">Found</option>
+        </select>
+
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="text" id="itemLocation" placeholder="Location">
+        <textarea id="itemDescription" placeholder="Description"></textarea>
+
+        <input type="text" id="itemContact" placeholder="Your Contact (Phone/Email)">
+
+        <!-- USER PHOTO -->
+        <label class="photo-label">Upload Your Photo</label>
+        <input type="file" id="userPhoto" accept="image/*">
+
+        <!-- ITEM PHOTO -->
+        <label class="photo-label">Upload Item Photo</label>
+        <input type="file" id="itemPhoto" accept="image/*">
+
+        <button onclick="addItem()">Submit</button>
+    </div>
+
+    <div class="list-container">
+        <h2>All Reports</h2>
+        <div id="itemsList"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
